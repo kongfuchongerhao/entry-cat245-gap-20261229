@@ -1,8 +1,8 @@
 # The Cat Who Definitely Didn't Touch the Sofa
 
-[![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/competitions/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
-[![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/competitions/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
-[![live](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/competitions/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/kongfuchongerhao/entry-cat245-gap-20261229/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/leaderboard)
+[![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/kongfuchongerhao/entry-cat245-gap-20261229/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![live](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
 make.fun bounty: https://make.fun/competitions/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a
 
